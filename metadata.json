@@ -1,0 +1,6 @@
+{
+  "name": "Girlfriend's Day Surprise",
+  "description": "An interactive, romantic, and emotional Girlfriend's Day surprise website with love counter, memories, polaroid gallery, 30 reasons, interactive love letter, music player, and proposal section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
